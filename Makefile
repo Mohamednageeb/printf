@@ -4,7 +4,7 @@ CC		= cc
 CFLAGS	= -Wall -Wextra -Werror
 AR		= ar rcs
 
-SRCS	= ft_printf.c ft_printf_char.c ft_printf_str.c
+SRCS	= ft_printf.c ft_conversions.c ft_print_nbrs.c
 OBJS	= $(SRCS:.c=.o)
 
 all: $(NAME)
